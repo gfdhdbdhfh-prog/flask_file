@@ -1,0 +1,37 @@
+{
+    "card_number": "1234 5678 9012 3456",
+    "promo_codes": {
+        "СКИДКА10": 10,
+        "СТАРТ5": 5
+    },
+    "products": [
+        {
+            "id": 1,
+            "name": "🗡️ Меч 1-разка",
+            "price": 220,
+            "description": "Это супер меч. Но только на 1 раз.",
+            "image_url": "https://via.placeholder.com/200?text=Меч"
+        },
+        {
+            "id": 2,
+            "name": "🧪 Хал зелье",
+            "price": 135,
+            "description": "При применении: +28 к макс. здоровью, +12 к урону. Эффекты: Жал, Прими здоровье (6), Последние IV, Огнестойкость, Сила IV, Регенерация (длительность 00:30).",
+            "image_url": "https://via.placeholder.com/200?text=Зелье"
+        },
+        {
+            "id": 3,
+            "name": "👨‍🚀 Шлем космонавта",
+            "price": 150,
+            "description": "Это украшение. Внимание: имеет проклятие несьёмности.",
+            "image_url": "https://via.placeholder.com/200?text=Шлем"
+        },
+        {
+        "id": 4,
+        "name": "📦 Кит «Пустота»",
+        "price": 26,
+        "description": "Хороший сет для хорошего старта.",
+        "image_url": "https://via.placeholder.com/200?text=Кит+Пустота"
+    }
+    ]
+}
